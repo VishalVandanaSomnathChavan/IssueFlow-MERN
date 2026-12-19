@@ -1,0 +1,28 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> issueflow@1.0.0 test
+> node --test tests/validation.test.js tests/api.test.js
+
+✔ HTTP create, list, get, patch, delete workflow (137.501778ms)
+✔ HTTP validation rejects invalid and unknown input (31.056826ms)
+✔ HTTP malformed JSON and invalid ID (14.92373ms)
+✔ HTTP missing issue 404, unknown route and empty patch (26.477787ms)
+✔ HTTP search and priority filtering (17.573311ms)
+API error: Error 503
+✔ HTTP database outage reports 503 instead of false success (19.718117ms)
+✔ HTTP oversized payload returns 413 (26.294812ms)
+✔ creation trims title and supplies defaults (1.580715ms)
+✔ missing and whitespace-only title rejected (1.17935ms)
+✔ unsupported enum values and overlength data rejected (0.492697ms)
+✔ non-string fields and unknown keys rejected (0.518172ms)
+✔ partial update changes one allowed field without resetting defaults (2.826884ms)
+✔ bad request shapes and malformed IDs rejected (0.431747ms)
+✔ query filters are normalized and invalid filters rejected (0.595757ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 858.907264
