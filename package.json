@@ -1,0 +1,31 @@
+{
+  "name": "issueflow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A MERN developer issue tracker for small teams and personal projects.",
+  "engines": {"node": ">=20.19"},
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c cyan,magenta \"npm:server\" \"npm:client\"",
+    "server": "node --watch server/index.js",
+    "client": "vite --host 127.0.0.1",
+    "demo": "concurrently -k -n api,web -c cyan,magenta \"node server/demo.js\" \"npm:client\"",
+    "build": "vite build",
+    "start": "node server/index.js",
+    "test": "node --test tests/validation.test.js tests/api.test.js",
+    "test:mongo": "node --test tests/mongo.integration.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.12.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "mongodb-memory-server-core": "^10.1.4",
+    "vite": "^6.1.0"
+  }
+}
