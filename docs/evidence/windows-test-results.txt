@@ -1,0 +1,41 @@
+Source: candidate-provided terminal output, Windows 11, 20 December 2026.
+
+> issueflow@1.0.0 test
+> node --test tests/validation.test.js tests/api.test.js
+
+✔ HTTP create, list, get, patch, delete workflow (148.7091ms)
+✔ HTTP validation rejects invalid and unknown input (21.7524ms)
+✔ HTTP malformed JSON and invalid ID (16.647ms)
+✔ HTTP missing issue 404, unknown route and empty patch (25.4403ms)
+✔ HTTP search and priority filtering (85.5476ms)
+API error: Error 503
+✔ HTTP database outage reports 503 instead of false success (17.1765ms)
+✔ HTTP oversized payload returns 413 (18.2328ms)
+✔ creation trims title and supplies defaults (2.1466ms)
+✔ missing and whitespace-only title rejected (1.5633ms)
+✔ unsupported enum values and overlength data rejected (0.5196ms)
+✔ non-string fields and unknown keys rejected (2.0373ms)
+✔ partial update changes one allowed field without resetting defaults (3.1607ms)
+✔ bad request shapes and malformed IDs rejected (0.5144ms)
+✔ query filters are normalized and invalid filters rejected (0.5216ms)
+ℹ tests 14
+ℹ suites 0
+ℹ pass 14
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 687.1426
+
+> issueflow@1.0.0 test:mongo
+> node --test tests/mongo.integration.test.js
+
+✔ real MongoDB integration: validation, literal search, CRUD and reconnect persistence (673.3994ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1753.4054
